@@ -1,0 +1,22 @@
+.{
+    .name = .ziggy_core,
+    .version = "0.1.0",
+    .fingerprint = 0xbab9cf51ac7e67ab,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        // Optional dependencies for profiling features
+        .ztracy = .{
+            .url = "https://github.com/zig-gamedev/ztracy/archive/refs/heads/main.zip",
+            .hash = "ztracy-0.14.0-dev-zHJSqzUHGQAmhJybhlwtl1QKevUBw4M5YKZqPfWx2y99",
+            .lazy = true,
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "tests",
+        "README.md",
+        "LICENSE",
+    },
+}
